@@ -6,10 +6,74 @@ import vistiMoviesImg from "../imgs/vistimovies.png";
 import shortyImg from "../imgs/shorty.png";
 import lamboImg from "../imgs/lambo-img.png";
 import readMoreIcon from "../imgs/read_more_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg";
+import uzhamyonImg from "../imgs/uzhamyon.png";
+import uzhamyonLogo from "../logo/uzhamyon-logo.png";
+import hometaskImg from "../imgs/hometask.png";
+import hometaskLogo from "../logo/hometask-logo.png";
 
 export default function Projects() {
   return (
     <section className="projects" id="projects" data-aos="fade-up">
+      <div className="project">
+        <div className="project-heading" data-aos="fade-right">
+          <p className="featured">Featured Project</p>
+          <h3 className="project-title project-title-with-logo">
+            <img src={uzhamyonLogo} alt="" className="project-logo" />
+            UzHamyon
+          </h3>
+        </div>
+        <div className="project-content">
+          <div className="project-description" data-aos="fade-right">
+            <p>
+              UzHamyon — an AI expense tracker that lives in Telegram. Write
+              "Taksiga 25 ming, tushlikka 40 ming berdim" or just send a voice
+              message: the bot finds the amounts, sorts them into categories and
+              saves them once you confirm. A Telegram Mini App shows your
+              balance, cash-flow charts and AI insights. Built with Next.js,
+              Supabase and Gemini AI.
+            </p>
+          </div>
+          <img src={uzhamyonImg} alt="UzHamyon landing page" className="project-image" data-aos="fade-up" />
+          <div className="project-card" data-aos="fade-left"></div>
+        </div>
+        <div className="project-footer" data-aos="fade-right">
+          <a href="https://uzhamyon-landing.vercel.app/" className="read-more-link">
+            <p className="typing">Read More</p>
+          </a>
+        </div>
+        <div className="shadow1" data-aos="fade-down"></div>
+      </div>
+
+      <div className="project project2">
+        <div className="project-heading" data-aos="fade-right">
+          <p className="featured">Featured Project</p>
+          <h3 className="project-title project-title-with-logo">
+            <img src={hometaskLogo} alt="" className="project-logo" />
+            HomeTask
+          </h3>
+        </div>
+        <div className="project-content">
+          <div className="project-description" data-aos="fade-right">
+            <p>
+              HomeTask — a homework and IELTS platform for teachers and
+              students. Teachers manage students, build a task library, assign
+              work and review submissions. It also includes an IELTS Academic
+              Reading exam simulator: Gemini AI turns a test into 40 questions,
+              and students take a timed computer-delivered exam with automatic
+              band scoring. Built with React, Vite and Supabase.
+            </p>
+          </div>
+          <img src={hometaskImg} alt="HomeTask teacher dashboard" className="project-image" data-aos="fade-up" />
+          <div className="project-card" data-aos="fade-left"></div>
+        </div>
+        <div className="project-footer" data-aos="fade-right">
+          <a href="https://home-task-virid.vercel.app/" className="read-more-link">
+            <p className="typing">Read More</p>
+          </a>
+        </div>
+        <div className="shadow1" data-aos="fade-down"></div>
+      </div>
+
       <div className="project">
         <div className="project-heading" data-aos="fade-right">
           <p className="featured">Featured Project</p>
